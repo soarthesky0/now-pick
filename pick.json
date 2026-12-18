@@ -1,36 +1,36 @@
 {
-  "pickedAt": "2026-12-18T18:29:53+09:00",
+  "pickedAt": "2026-12-18T18:59:30.292+09:00",
   "timeBand": "夕方",
   "songs": [
     {
-      "title": "Pierce",
+      "title": "HERO",
+      "artist": "Vaundy",
+      "album": "裸の勇者 - EP",
+      "releaseYear": 2022,
+      "reason": "夕方に合う久々の曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/8b/c9/798bc942-3a35-7796-b16a-b6bccc85757f/4547366545098.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/hero/1600223382?i=1600223390&uo=4",
+      "isNew": false
+    },
+    {
+      "title": "Wherever you are",
       "artist": "ONE OK ROCK",
-      "album": "残響リファレンス",
-      "releaseYear": 2011,
-      "reason": "夕方によく聴く系統の久々の一曲",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/de/4b/70de4b67-1049-388f-3c3d-079515e5eb45/25UMGIM89649.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/pierce/1838917940?i=1838917956&uo=4",
+      "album": "Nicheシンドローム",
+      "releaseYear": 2010,
+      "reason": "久々に聴く夕方のバラード",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/f4/a1/53f4a1a3-ae4f-2406-2e89-f49e8a3d1ec1/25UMGIM89645.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/wherever-you-are/1838917127?i=1838917139&uo=4",
       "isNew": false
     },
     {
-      "title": "Coffee",
-      "artist": "Mrs. GREEN APPLE",
-      "album": "ENSEMBLE",
-      "releaseYear": 2018,
-      "reason": "夕方の好みに合う穏やかな一曲",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/coffee/1360523851?i=1360524272&uo=4",
-      "isNew": false
-    },
-    {
-      "title": "ゆめくいしょうじょ",
-      "artist": "米津玄師",
-      "album": "ピースサイン - Peace Sign - EP",
-      "releaseYear": 2017,
-      "reason": "夕方によく聴く系統の久々の一曲",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a2/60/65/a260650f-8967-2697-ff52-ef65589ab38f/jacket_SRCL09458B00Z_550.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/%E3%82%86%E3%82%81%E3%81%8F%E3%81%84%E3%81%97%E3%82%87%E3%81%86%E3%81%98%E3%82%87/1537458309?i=1537458312&uo=4",
-      "isNew": false
+      "title": "ゾートロープ・ウィークエンド",
+      "artist": "Enfants",
+      "album": "ゾートロープ・ウィークエンド - Single",
+      "releaseYear": 2026,
+      "reason": "好きな系統の新曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/66/06/916606ca-e1f5-56b4-5cb4-c8bb972fa813/4525853908991.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%BE%E3%83%BC%E3%83%88%E3%83%AD%E3%83%BC%E3%83%97-%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89/6838986685?i=6838986686&uo=4",
+      "isNew": true
     }
   ]
 }
