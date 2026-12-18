@@ -1,0 +1,36 @@
+{
+  "pickedAt": "2026-12-18T17:59:50+09:00",
+  "timeBand": "夕方",
+  "songs": [
+    {
+      "title": "残像の愛し方",
+      "artist": "Tele",
+      "album": "残像の愛し方 - Single",
+      "releaseYear": 2025,
+      "reason": "夕方によく聴くTeleの曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/ba/57/ccba57a9-ddc0-6097-db93-cd8d5dd20e70/TFDS-01158.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%AE%8B%E5%83%8F%E3%81%AE%E6%84%9B%E3%81%97%E6%96%B9/1796305699?i=1796305700&uo=4",
+      "isNew": false
+    },
+    {
+      "title": "遠恋 (BACK TO THE LIVE HOUSE TOUR 2023 Live at Zepp Haneda(TOKYO) [2023/7/5])",
+      "artist": "RADWIMPS",
+      "album": "BACK TO THE LIVE HOUSE TOUR 2023",
+      "releaseYear": 2024,
+      "reason": "夕方に合うよく聴く系統",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/a3/ab/1ba3ab2b-7b2d-81ea-44cb-54650499a1c7/24UMGIM26539.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E9%81%A0%E6%81%8B-back-to-the-live-house-tour-2023-live-at-zepp/1737125017?i=1737127023&uo=4",
+      "isNew": false
+    },
+    {
+      "title": "紫陽花",
+      "artist": "PEOPLE 1",
+      "album": "紫陽花 - Single",
+      "releaseYear": 2022,
+      "reason": "よく聴く定番を久しぶりに",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/b3/16/80b3164f-a6d5-e42f-2613-d99a121af68c/4547366570489.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%B4%AB%E9%99%BD%E8%8A%B1/1629869306?i=1629869309&uo=4",
+      "isNew": false
+    }
+  ]
+}
