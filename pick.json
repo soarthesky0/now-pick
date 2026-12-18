@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-18T18:59:30.292+09:00","songs":[{"album":"裸の勇者 - EP","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/8b/c9/798bc942-3a35-7796-b16a-b6bccc85757f/4547366545098.jpg/600x600bb.jpg","artist":"Vaundy","isNew":false,"reason":"夕方に合う久々の曲","releaseYear":2022,"stats":{"addedToLibraryAt":"2024-08-09T09:13:08Z","lastPlayedAt":"2026-11-01T10:36:23Z","libraryRank":48,"playCount":69},"title":"HERO","url":"https://music.apple.com/jp/album/hero/1600223382?i=1600223390&uo=4"},{"album":"Nicheシンドローム","art":"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/f4/a1/53f4a1a3-ae4f-2406-2e89-f49e8a3d1ec1/25UMGIM89645.rgb.jpg/600x600bb.jpg","artist":"ONE OK ROCK","isNew":false,"reason":"久々に聴く夕方のバラード","releaseYear":2010,"stats":{"addedToLibraryAt":"2023-06-15T15:26:25Z","lastPlayedAt":"2026-11-17T04:59:51Z","libraryRank":2,"playCount":143},"title":"Wherever you are","url":"https://music.apple.com/jp/album/wherever-you-are/1838917127?i=1838917139&uo=4"},{"album":"ゾートロープ・ウィークエンド - Single","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/66/06/916606ca-e1f5-56b4-5cb4-c8bb972fa813/4525853908991.jpg/600x600bb.jpg","artist":"Enfants","isNew":true,"reason":"好きな系統の新曲","releaseYear":2026,"stats":null,"title":"ゾートロープ・ウィークエンド","url":"https://music.apple.com/jp/album/%E3%82%BE%E3%83%BC%E3%83%88%E3%83%AD%E3%83%BC%E3%83%97-%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89/6838986685?i=6838986686&uo=4"}],"timeBand":"夕方"}
+{
+  "pickedAt": "2026-12-18T18:59:30.292+09:00",
+  "songs": [
+    {
+      "album": "裸の勇者 - EP",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/8b/c9/798bc942-3a35-7796-b16a-b6bccc85757f/4547366545098.jpg/600x600bb.jpg",
+      "artist": "Vaundy",
+      "isNew": false,
+      "reason": "夕方に合う久々の曲",
+      "releaseYear": 2022,
+      "stats": {
+        "addedToLibraryAt": "2024-08-09T09:13:08Z",
+        "lastPlayedAt": "2026-11-01T10:36:23Z",
+        "libraryRank": 48,
+        "playCount": 69
+      },
+      "title": "HERO",
+      "url": "https://music.apple.com/jp/album/hero/1600223382?i=1600223390&uo=4",
+      "bg": {
+        "from": "#843335",
+        "to": "#592122"
+      }
+    },
+    {
+      "album": "Nicheシンドローム",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/f4/a1/53f4a1a3-ae4f-2406-2e89-f49e8a3d1ec1/25UMGIM89645.rgb.jpg/600x600bb.jpg",
+      "artist": "ONE OK ROCK",
+      "isNew": false,
+      "reason": "久々に聴く夕方のバラード",
+      "releaseYear": 2010,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:26:25Z",
+        "lastPlayedAt": "2026-11-17T04:59:51Z",
+        "libraryRank": 2,
+        "playCount": 143
+      },
+      "title": "Wherever you are",
+      "url": "https://music.apple.com/jp/album/wherever-you-are/1838917127?i=1838917139&uo=4",
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "album": "ゾートロープ・ウィークエンド - Single",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/66/06/916606ca-e1f5-56b4-5cb4-c8bb972fa813/4525853908991.jpg/600x600bb.jpg",
+      "artist": "Enfants",
+      "isNew": true,
+      "reason": "好きな系統の新曲",
+      "releaseYear": 2026,
+      "stats": null,
+      "title": "ゾートロープ・ウィークエンド",
+      "url": "https://music.apple.com/jp/album/%E3%82%BE%E3%83%BC%E3%83%88%E3%83%AD%E3%83%BC%E3%83%97-%E3%82%A6%E3%82%A3%E3%83%BC%E3%82%AF%E3%82%A8%E3%83%B3%E3%83%89/6838986685?i=6838986686&uo=4",
+      "bg": {
+        "from": "#686c38",
+        "to": "#474925"
+      }
+    }
+  ],
+  "timeBand": "夕方"
+}
