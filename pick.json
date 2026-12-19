@@ -1,1 +1,56 @@
-{"pickedAt": "2026-12-19T11:08:15.898Z", "timeBand": "夜", "songs": [{"title": "All Mine", "artist": "ONE OK ROCK", "album": "人生×僕=", "releaseYear": 2013, "reason": "久しぶりのONE OK ROCK", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/69/70/1d697006-121e-1774-d871-31fc0cf7abfa/25UMGIM89650.rgb.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/all-mine/1838917460?i=1838917477&uo=4", "isNew": false, "stats": {"addedToLibraryAt": null, "lastPlayedAt": "2026-05-10T21:01:16.000Z", "libraryRank": 12, "playCount": 93}, "bg": {"from": "#505767", "to": "#353a45"}}, {"title": "初恋", "artist": "Tele", "album": "初恋 - Single", "releaseYear": 2023, "reason": "Teleの初期衝動を再び", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8c/74/5a/8c745ace-483b-05ae-4178-b153b7068fa9/TFDS-00969WW.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E5%88%9D%E6%81%8B/1715583969?i=1715583972&uo=4", "isNew": false, "stats": {"addedToLibraryAt": null, "lastPlayedAt": "2026-12-01T05:59:03.000Z", "libraryRank": null, "playCount": 30}, "bg": {"from": "#6a614d", "to": "#474133"}}, {"title": "ヒッチコック", "artist": "ヨルシカ", "album": "負け犬にアンコールはいらない", "releaseYear": 2018, "reason": "ヨルシカの名曲を新しく", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E3%83%92%E3%83%83%E3%83%81%E3%82%B3%E3%83%83%E3%82%AF/1648875799?i=1648876084&uo=4", "isNew": true, "stats": null, "bg": {"from": "#334784", "to": "#212f59"}}]}
+{
+  "pickedAt": "2026-12-19T12:01:05.285Z",
+  "timeBand": "夜",
+  "songs": [
+    {
+      "title": "名前は片想い",
+      "artist": "indigo la End",
+      "album": "名前は片想い - Single",
+      "releaseYear": 2023,
+      "reason": "夜にしみる片想いの余韻",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ee/d6/c2/eed6c289-ae08-9950-7468-cf4fbf7ab9e4/5054197495533.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%90%8D%E5%89%8D%E3%81%AF%E7%89%87%E6%83%B3%E3%81%84/1661195269?i=1661195274&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#705848",
+        "to": "#4b3b2f"
+      }
+    },
+    {
+      "title": "永遠のブルー",
+      "artist": "羊文学",
+      "album": "永遠のブルー - Single",
+      "releaseYear": 2023,
+      "reason": "青く澄んだ夜のギター",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/7d/a8/5f7da8ed-a26e-eac3-00c3-3053ed77b21e/4547366610109.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E3%83%96%E3%83%AB%E3%83%BC/1671936657?i=1671936658&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#3b627d",
+        "to": "#264154"
+      }
+    },
+    {
+      "title": "DNA",
+      "artist": "Tele",
+      "album": "「残像の愛し方、或いはそれによって産み落ちた自身の歪さを、受け入れる為に僕たちが過ごす寄る辺の無い幾つかの日々について。」",
+      "releaseYear": 2025,
+      "reason": "久しぶりに聴くTeleの核",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/5f/be/5b5fbe0b-34e6-8092-f115-4204bd2bfdcc/PPTF-8174.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/dna/1804255334?i=1804255526&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": null,
+        "lastPlayedAt": "2026-12-04T12:09:50.000Z",
+        "libraryRank": 48,
+        "playCount": 45
+      },
+      "bg": {
+        "from": "#4e5f69",
+        "to": "#343f47"
+      }
+    }
+  ]
+}
