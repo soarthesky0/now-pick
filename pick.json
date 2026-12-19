@@ -1,55 +1,50 @@
 {
-  "pickedAt": "2026-12-19T12:01:05.285Z",
+  "pickedAt": "2026-12-19T13:01:35.928Z",
   "timeBand": "夜",
   "songs": [
     {
-      "title": "名前は片想い",
+      "title": "Autopilot",
+      "artist": "Enfants",
+      "album": "Q. - EP",
+      "releaseYear": 2023,
+      "reason": "Enfantsの未聴曲を夜に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/4d/d7/0e4dd716-d0cc-1679-db6f-b53be38bb519/4525853416199.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/autopilot/1680852173?i=1680852178&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#515f67",
+        "to": "#353f45"
+      }
+    },
+    {
+      "title": "常夜燈",
+      "artist": "PEOPLE 1",
+      "album": "常夜燈 - Single",
+      "releaseYear": 2020,
+      "reason": "PEOPLE 1の未聴曲を夜に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/67/ba/7e67baa7-7627-30fc-9867-adac0ee52d9a/859755970720_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%B8%B8%E5%A4%9C%E7%87%88/1522458185?i=1522458306&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#76642e",
+        "to": "#51441e"
+      }
+    },
+    {
+      "title": "心ふたつ",
       "artist": "indigo la End",
-      "album": "名前は片想い - Single",
-      "releaseYear": 2023,
-      "reason": "夜にしみる片想いの余韻",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ee/d6/c2/eed6c289-ae08-9950-7468-cf4fbf7ab9e4/5054197495533.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/%E5%90%8D%E5%89%8D%E3%81%AF%E7%89%87%E6%83%B3%E3%81%84/1661195269?i=1661195274&uo=4",
+      "album": "幸せが溢れたら",
+      "releaseYear": 2015,
+      "reason": "indigoの未聴曲を夜に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/c7/50/9c/c7509cae-d82f-a3c4-0c19-d26d72daeec4/825646155903.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%BF%83%E3%81%B5%E3%81%9F%E3%81%A4/955122669?i=955122673&uo=4",
       "isNew": true,
       "stats": null,
       "bg": {
-        "from": "#705848",
-        "to": "#4b3b2f"
-      }
-    },
-    {
-      "title": "永遠のブルー",
-      "artist": "羊文学",
-      "album": "永遠のブルー - Single",
-      "releaseYear": 2023,
-      "reason": "青く澄んだ夜のギター",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5f/7d/a8/5f7da8ed-a26e-eac3-00c3-3053ed77b21e/4547366610109.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/%E6%B0%B8%E9%81%A0%E3%81%AE%E3%83%96%E3%83%AB%E3%83%BC/1671936657?i=1671936658&uo=4",
-      "isNew": true,
-      "stats": null,
-      "bg": {
-        "from": "#3b627d",
-        "to": "#264154"
-      }
-    },
-    {
-      "title": "DNA",
-      "artist": "Tele",
-      "album": "「残像の愛し方、或いはそれによって産み落ちた自身の歪さを、受け入れる為に僕たちが過ごす寄る辺の無い幾つかの日々について。」",
-      "releaseYear": 2025,
-      "reason": "久しぶりに聴くTeleの核",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/5f/be/5b5fbe0b-34e6-8092-f115-4204bd2bfdcc/PPTF-8174.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/dna/1804255334?i=1804255526&uo=4",
-      "isNew": false,
-      "stats": {
-        "addedToLibraryAt": null,
-        "lastPlayedAt": "2026-12-04T12:09:50.000Z",
-        "libraryRank": 48,
-        "playCount": 45
-      },
-      "bg": {
-        "from": "#4e5f69",
-        "to": "#343f47"
+        "from": "#676151",
+        "to": "#454135"
       }
     }
   ]
