@@ -1,1 +1,51 @@
-{"pickedAt": "2026-12-20T13:03:03.722Z", "timeBand": "夜", "songs": [{"title": "カメレオン", "artist": "King Gnu", "album": "カメレオン - Single", "releaseYear": 2022, "reason": "夜の空気に合う一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/28/5e/6a/285e6aab-fb7d-aca7-2cd0-7d0502cabdde/4547366552881.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%83%A1%E3%83%AC%E3%82%AA%E3%83%B3/1609217180?i=1609217181&uo=4", "isNew": true, "stats": null, "bg": {"from": "#67694e", "to": "#454734"}}, {"title": "KICK BACK", "artist": "米津玄師", "album": "KICK BACK - Single", "releaseYear": 2022, "reason": "夜に勢いを足す一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4e/a8/75/4ea875d1-bdb6-9b83-185a-646391cbffbd/4547366589849.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/kick-back/1648272179?i=1648272180&uo=4", "isNew": true, "stats": null, "bg": {"from": "#843833", "to": "#592421"}}, {"title": "天体観測", "artist": "BUMP OF CHICKEN", "album": "天体観測 - Single", "releaseYear": 2001, "reason": "星空みたいな夜の定番", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/50/85/26/50852674-2973-742b-d4ea-8d0bae94f344/TFCC-87080WW.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E5%A4%A9%E4%BD%93%E8%A6%B3%E6%B8%AC/1465863818?i=1465863819&uo=4", "isNew": true, "stats": null, "bg": {"from": "#68654f", "to": "#464434"}}]}
+{
+  "pickedAt": "2026-12-20T14:01:20.200Z",
+  "timeBand": "夜",
+  "songs": [
+    {
+      "title": "結",
+      "artist": "Saucy Dog",
+      "album": "結 - Single",
+      "releaseYear": 2020,
+      "reason": "夜に寄り添う新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/f2/0a/c4f20af9-c8d4-0abf-d231-8ea7250d7f55/25UMGIM98722.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%B5%90/1839432926?i=1839433157&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#396f75",
+        "to": "#254b4f"
+      }
+    },
+    {
+      "title": "カタオモイ",
+      "artist": "Aimer",
+      "album": "daydream",
+      "releaseYear": 2016,
+      "reason": "夜の静けさに合う片思い",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/4a/84/464a843d-14cc-e5e2-a9d6-763eb558e104/4547366270358.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%BF%E3%82%AA%E3%83%A2%E3%82%A4/1538258997?i=1538259004&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#4a646e",
+        "to": "#31434a"
+      }
+    },
+    {
+      "title": "115万キロのフィルム",
+      "artist": "Official髭男dism",
+      "album": "エスカパレード",
+      "releaseYear": 2018,
+      "reason": "夜に浸れる新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/40/e8/2d/40e82dfb-55b4-7016-1127-357ab78d3f7f/jk.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/115%E4%B8%87%E3%82%AD%E3%83%AD%E3%81%AE%E3%83%95%E3%82%A3%E3%83%AB%E3%83%A0/1394013451?i=1394013614&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#76642e",
+        "to": "#51441e"
+      }
+    }
+  ]
+}
