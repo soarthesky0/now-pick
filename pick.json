@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-22T01:00:47.515Z","timeBand":"昼","songs":[{"title":"夜凪 (feat. にしな)","artist":"indigo la End","album":"MOLTING AND DANCING","releaseYear":2025,"reason":"久しぶりのindigo、朝に静かに","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8f/0d/e2/8f0de2fa-dcb6-89db-4b35-a08607c8354e/5021732589866.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E5%A4%9C%E5%87%AA-feat-%E3%81%AB%E3%81%97%E3%81%AA/1786313034?i=1786313049&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2025-02-06T14:31:53.000Z","lastPlayedAt":"2026-07-19T06:32:56.000Z","libraryRank":45,"playCount":70},"bg":{"from":"#823639","to":"#582325"}},{"title":"NA・MA・RA","artist":"Chevon","album":"NA・MA・RA - Single","releaseYear":null,"reason":"新譜Chevon、勢いを試す","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/64/78/65647819-fcd9-495a-2f87-8c4acde91633/ANTCD-A0000021911.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/na-ma-ra/6843841902?i=6843841904&uo=4","isNew":true,"stats":null,"bg":{"from":"#843834","to":"#592421"}},{"title":"Coffee","artist":"Mrs. GREEN APPLE","album":"ENSEMBLE","releaseYear":2018,"reason":"久々のミセス初期曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/56/d4/1e/56d41e84-b659-a170-6712-cfc8d47691a0/00602567503408.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/coffee/1360523851?i=1360524272&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-21T14:10:21.000Z","lastPlayedAt":"2026-09-13T06:39:09.000Z","libraryRank":28,"playCount":82},"bg":{"from":"#803e38","to":"#562824"}}]}
+{
+  "pickedAt": "2026-12-22T02:00:52.601Z",
+  "timeBand": "昼",
+  "songs": [
+    {
+      "title": "me me she (BACK TO THE LIVE HOUSE TOUR 2023 Live at Zepp Haneda(TOKYO) [2023/7/5])",
+      "artist": "RADWIMPS",
+      "album": "BACK TO THE LIVE HOUSE TOUR 2023",
+      "releaseYear": 2024,
+      "reason": "久しぶりに聴く名曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/a3/ab/1ba3ab2b-7b2d-81ea-44cb-54650499a1c7/24UMGIM26539.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/me-me-she-back-to-the-live-house-tour-2023-live-at/1737125017?i=1737126156&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:41:53.000Z",
+        "lastPlayedAt": "2026-11-17T06:40:59.000Z",
+        "libraryRank": 24,
+        "playCount": 85
+      },
+      "bg": {
+        "from": "#6c5b4c",
+        "to": "#483d32"
+      }
+    },
+    {
+      "title": "CHAINSAW BLOOD",
+      "artist": "Vaundy",
+      "album": "replica",
+      "releaseYear": 2022,
+      "reason": "Vaundyの勢いある一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8a/eb/75/8aeb7526-6fe4-a81a-5dce-c5d026e7f036/4547366655728.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/chainsaw-blood/1714599649?i=1714600003&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#76622e",
+        "to": "#51431e"
+      }
+    },
+    {
+      "title": "Broken Heart of Gold (Acoustic)",
+      "artist": "ONE OK ROCK",
+      "album": "Broken Heart of Gold (Acoustic) - Single",
+      "releaseYear": 2021,
+      "reason": "久々のAcoustic版",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/d0/c2/95d0c293-dac5-d796-2c80-b71615052a32/075679776853.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/broken-heart-of-gold-acoustic/1574225703?i=1574225704&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:24:30.000Z",
+        "lastPlayedAt": "2026-07-15T13:43:28.000Z",
+        "libraryRank": 19,
+        "playCount": 89
+      },
+      "bg": {
+        "from": "#387231",
+        "to": "#254e20"
+      }
+    }
+  ]
+}
