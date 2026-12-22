@@ -1,1 +1,41 @@
-{"pickedAt":"2026-12-22T08:00:21.473Z","timeBand":"夕方","songs":[{"title":"Véranda","artist":"Tele","album":"Véranda - Single","releaseYear":2022,"reason":"夕方の帰り道にちょうどいい","art":"https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e4/5c/1d/e45c1d31-c1ed-126c-8e21-67de87642b16/TFDS-00825WW.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/v%C3%A9randa/1642286385?i=1642286506&uo=4","isNew":false,"stats":{"addedToLibraryAt":null,"lastPlayedAt":"2026-12-08T10:58:51.000Z","libraryRank":null,"playCount":9},"bg":{"from":"#6e682b","to":"#4c481c"}},{"title":"シェキララ","artist":"Chilli Beans.","album":"d a n c i n g  a l o n e - EP","releaseYear":2021,"reason":"新しい出会い、軽やかに","art":"https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/55/ab/40/55ab40ec-e036-fd69-0dfa-207e72411b49/ANTCD-A0000004974.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%82%B7%E3%82%A7%E3%82%AD%E3%83%A9%E3%83%A9/1579829420?i=1579829425&uo=4","isNew":true,"stats":null,"bg":{"from":"#7a603d","to":"#524028"}}]}
+{
+  "pickedAt": "2026-12-22T08:59:08.381Z",
+  "timeBand": "夕方",
+  "songs": [
+    {
+      "title": "又三郎",
+      "artist": "ヨルシカ",
+      "album": "幻燈",
+      "releaseYear": 2023,
+      "reason": "好きな系統の新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/67/8b/28678b21-99c0-4c46-11ff-758036cc8622/26UMGIM75008.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%8F%88%E4%B8%89%E9%83%8E/6781645642?i=6781645780&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#7b6432",
+        "to": "#544321"
+      }
+    },
+    {
+      "title": "真っ赤な空を見ただろうか",
+      "artist": "BUMP OF CHICKEN",
+      "album": "present from you",
+      "releaseYear": 2008,
+      "reason": "夕空に重なるBUMP",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f1/9e/9b/f19e9bce-c91b-4865-b853-b7c89f1f06aa/TFCC-86257WW.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%9C%9F%E3%81%A3%E8%B5%A4%E3%81%AA%E7%A9%BA%E3%82%92%E8%A6%8B%E3%81%9F%E3%81%A0%E3%82%8D%E3%81%86%E3%81%8B/1464634952?i=1464634964&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2026-12-09T06:19:04.000Z",
+        "lastPlayedAt": "2026-12-11T15:30:49.000Z",
+        "libraryRank": null,
+        "playCount": 9
+      },
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    }
+  ]
+}
