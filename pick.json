@@ -1,1 +1,56 @@
-{"pickedAt":"2026-12-23T12:58:48.735Z","timeBand":"夜","songs":[{"title":"Autopilot","artist":"Enfants","album":"Q. - EP","releaseYear":2023,"reason":"夜に合うEnfantsの良曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/4d/d7/0e4dd716-d0cc-1679-db6f-b53be38bb519/4525853416199.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/autopilot/1680852173?i=1680852178&uo=4","isNew":false,"stats":null,"bg":{"from":"#515f67","to":"#353f45"}},{"title":"HE IS MINE","artist":"クリープハイプ","album":"踊り場から愛を込めて","releaseYear":2010,"reason":"好きな系統の新曲候補","art":"https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a4/9d/2b/a49d2b16-cdee-ddb1-5027-db9aa87db7f2/602508019814_cover.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/he-is-mine/1568033402?i=1568033625&uo=4","isNew":true,"stats":null,"bg":{"from":"#774159","to":"#502a3c"}},{"title":"怪獣の花唄","artist":"Vaundy","album":"strobo","releaseYear":2020,"reason":"久しぶりのVaundy代表曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3%E3%81%AE%E8%8A%B1%E5%94%84/1706831732?i=1706832137&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-15T15:34:52.000Z","lastPlayedAt":"2026-10-29T03:55:42.000Z","libraryRank":null,"playCount":70},"bg":{"from":"#84337b","to":"#592153"}}]}
+{
+  "pickedAt": "2026-12-23T13:58:48.572Z",
+  "timeBand": "夜",
+  "songs": [
+    {
+      "title": "最終列車は25時",
+      "artist": "Lamp",
+      "album": "恋人へ",
+      "releaseYear": 2004,
+      "reason": "夜の終わりに合う一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/96/34/bd/9634bd06-4484-3792-ce1b-a64a96710d22/4521640105079_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%9C%80%E7%B5%82%E5%88%97%E8%BB%8A%E3%81%AF25%E6%99%82/1486281113?i=1486281117&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#705948",
+        "to": "#4b3b2f"
+      }
+    },
+    {
+      "title": "Older",
+      "artist": "リジー・マカルパイン",
+      "album": "Older (and Wiser)",
+      "releaseYear": 2024,
+      "reason": "静かな夜に合う新曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/3f/a6/bd3fa6e0-4e5e-f62f-55f2-537f740b9ce8/196872364651.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/older/1768859379?i=1768859859&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "話がしたいよ",
+      "artist": "BUMP OF CHICKEN",
+      "album": "aurora arc",
+      "releaseYear": 2019,
+      "reason": "久しぶりに聴きたい",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/f5/a6/94f5a674-c4fc-f3bc-1ff4-16b0316aa0fd/4517331073420.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E8%A9%B1%E3%81%8C%E3%81%97%E3%81%9F%E3%81%84%E3%82%88/1610683332?i=1610683345&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2026-12-09T06:18:51.000Z",
+        "lastPlayedAt": "2026-12-15T01:57:37.000Z",
+        "libraryRank": null,
+        "playCount": 10
+      },
+      "bg": {
+        "from": "#336d84",
+        "to": "#214959"
+      }
+    }
+  ]
+}
