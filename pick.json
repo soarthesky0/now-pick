@@ -1,1 +1,56 @@
-{"pickedAt":"2026-12-24T04:01:11.672Z","timeBand":"昼","songs":[{"title":"Dying Star","artist":"Enfants","album":"Dying Star - Single","releaseYear":2025,"reason":"久しぶりに聴きたい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/6d/87/c56d87a4-8f9d-c97b-0c96-1ef899859ddd/4525853644592.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/dying-star/1790436818?i=1790436819&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2025-01-29T14:55:29.000Z","lastPlayedAt":"2026-08-24T23:35:31.000Z","libraryRank":5,"playCount":128},"bg":{"from":"#755242","to":"#4f362b"}},{"title":"春泥棒","artist":"ヨルシカ","album":"春泥棒 - Single","releaseYear":2021,"reason":"昼に合う新しい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b5/41/ae/b541aecb-f51b-8760-a739-3b4cbcac18b8/20UM1IM10905.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%98%A5%E6%B3%A5%E6%A3%92/1545098070?i=1545098596&uo=4","isNew":true,"stats":null,"bg":{"from":"#646728","to":"#45481a"}},{"title":"Pierce","artist":"ONE OK ROCK","album":"残響リファレンス","releaseYear":2011,"reason":"掘り起こしの名曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/de/4b/70de4b67-1049-388f-3c3d-079515e5eb45/25UMGIM89649.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/pierce/1838917940?i=1838917956&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-08T14:17:05.000Z","lastPlayedAt":"2026-05-29T06:48:35.000Z","libraryRank":6,"playCount":128},"bg":{"from":"#845533","to":"#593921"}}]}
+{
+  "pickedAt": "2026-12-24T05:02:26.555Z",
+  "timeBand": "昼",
+  "songs": [
+    {
+      "title": "Spica",
+      "artist": "BUMP OF CHICKEN",
+      "album": "aurora arc",
+      "releaseYear": 2019,
+      "reason": "昼に静かに聴きたい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/f5/a6/94f5a674-c4fc-f3bc-1ff4-16b0316aa0fd/4517331073420.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/spica/1610683332?i=1610683350&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2026-12-11T04:23:53.000Z",
+        "lastPlayedAt": "2026-12-11T04:24:49.000Z",
+        "libraryRank": null,
+        "playCount": 1
+      },
+      "bg": {
+        "from": "#336d84",
+        "to": "#214959"
+      }
+    },
+    {
+      "title": "Soranji",
+      "artist": "Mrs. GREEN APPLE",
+      "album": "ANTENNA",
+      "releaseYear": 2022,
+      "reason": "新しく出会う一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a4/ad/58/a4ad5816-0612-60d0-3ea2-917bea2e9c8e/23UMGIM61979.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/soranji/1691229798?i=1691229814&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#844833",
+        "to": "#592f21"
+      }
+    },
+    {
+      "title": "unravel",
+      "artist": "ヨルシカ",
+      "album": "unravel - Single",
+      "releaseYear": 2026,
+      "reason": "昼に聴き直したい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/39/72/eb39729f-302e-b75e-7116-b2d88c2cfaff/26UM1IM12728.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/unravel/6845415625?i=6845415629&uo=4",
+      "isNew": false,
+      "stats": null,
+      "bg": {
+        "from": "#476570",
+        "to": "#2f434b"
+      }
+    }
+  ]
+}
