@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-24T20:00:39.312Z","timeBand":"朝","songs":[{"title":"ふたりごと","artist":"iri","album":"ふたりごと - Single","releaseYear":2025,"reason":"久しぶりに聴く名曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-15T15:42:34.000Z","lastPlayedAt":"2026-06-03T00:08:03.000Z","libraryRank":null,"playCount":47},"bg":{"from":"#336084","to":"#214059"}},{"title":"映帶する煙","artist":"君島大空","album":"映帶する煙","releaseYear":2023,"reason":"深夜に合う新しい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c8/b9/49/c8b949c5-5911-0069-4d59-addddf7ac671/4526180616269_APLS2208_JK.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%98%A0%E5%B8%B6%E3%81%99%E3%82%8B%E7%85%99/1660688950?i=1660688953&uo=4","isNew":true,"stats":null,"bg":{"from":"#79513f","to":"#513529"}},{"title":"Part of me","artist":"Mrs. GREEN APPLE","album":"Unity (Expanded Edition)","releaseYear":2022,"reason":"埋もれた一曲を再び","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/e8/66/f7e8661f-c89e-5df9-979e-45f7cf875b55/23UMGIM17971.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/part-of-me/1675598979?i=1675599197&uo=4","isNew":false,"stats":{"addedToLibraryAt":null,"lastPlayedAt":"2026-12-16T06:31:43.000Z","libraryRank":null,"playCount":10},"bg":{"from":"#39577e","to":"#253a55"}}]}
+{
+  "pickedAt": "2026-12-24T21:07:32.120Z",
+  "timeBand": "朝",
+  "songs": [
+    {
+      "title": "ふたりごと",
+      "artist": "iri",
+      "album": "ふたりごと - Single",
+      "releaseYear": 2025,
+      "reason": "久しぶりに聴きたい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:42:34.000Z",
+        "lastPlayedAt": "2026-06-03T00:08:03.000Z",
+        "libraryRank": null,
+        "playCount": 47
+      },
+      "bg": {
+        "from": "#336084",
+        "to": "#214059"
+      }
+    },
+    {
+      "title": "Sparkle",
+      "artist": "iri",
+      "album": "Sparkle",
+      "releaseYear": 2020,
+      "reason": "朝に合う新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6b/83/66/6b8366ee-62d8-941e-eda3-a26c95da75a9/VICL-65352.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/sparkle/1501123965?i=1501123968&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#6e6935",
+        "to": "#4b4823"
+      }
+    },
+    {
+      "title": "群青",
+      "artist": "YOASOBI",
+      "album": "THE BOOK",
+      "releaseYear": 2020,
+      "reason": "久しぶりに聴きたい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/8c/90/7f8c90dd-e11f-30d5-271d-4b72eee970bd/195497666737.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%BE%A4%E9%9D%92/1542182291?i=1542182767&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-10-30T04:19:13.000Z",
+        "lastPlayedAt": "2026-11-17T06:04:49.000Z",
+        "libraryRank": null,
+        "playCount": 45
+      },
+      "bg": {
+        "from": "#843333",
+        "to": "#592121"
+      }
+    }
+  ]
+}
