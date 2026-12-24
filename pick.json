@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-24T17:59:40.225Z","timeBand":"深夜","songs":[{"title":"夏夜のマジック","artist":"indigo la End","album":"悲しくなる前に - Single","releaseYear":2015,"reason":"深夜に静かに浸れる一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/70/27/8b7027d3-e6b4-b715-bbc8-17d54db905ba/825646081790.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E5%A4%8F%E5%A4%9C%E3%81%AE%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF/1000136723?i=1000136914&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-07-09T06:09:45.000Z","lastPlayedAt":"2026-11-28T06:55:18.000Z","libraryRank":null,"playCount":47},"bg":{"from":"#504375","to":"#352c4f"}},{"title":"SURELY","artist":"never young beach","album":"A GOOD TIME","releaseYear":2017,"reason":"新しい出会い、軽やかに","art":"https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b4/18/7f/b4187fe9-51df-f7c2-b8ec-7c0802c086a5/VEATP-34344.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/surely/1249256517?i=1249256924&uo=4","isNew":true,"stats":null,"bg":{"from":"#823e35","to":"#582822"}},{"title":"ふたりごと","artist":"iri","album":"ふたりごと - Single","releaseYear":2025,"reason":"久しぶりに聴く名曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-15T15:42:34.000Z","lastPlayedAt":"2026-06-03T00:08:03.000Z","libraryRank":null,"playCount":47},"bg":{"from":"#336084","to":"#214059"}}]}
+{
+  "pickedAt": "2026-12-24T19:01:18.456Z",
+  "timeBand": "深夜",
+  "songs": [
+    {
+      "title": "ケセラセラ",
+      "artist": "Mrs. GREEN APPLE",
+      "album": "ケセラセラ - Single",
+      "releaseYear": 2023,
+      "reason": "深夜の背中を押す一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/22/db/2522db04-1404-086a-c8a2-253484030b36/23UMGIM37150.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%B1%E3%82%BB%E3%83%A9%E3%82%BB%E3%83%A9/1681600496?i=1681600508&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-17T06:36:42.000Z",
+        "lastPlayedAt": "2026-11-17T09:26:09.000Z",
+        "libraryRank": null,
+        "playCount": 47
+      },
+      "bg": {
+        "from": "#835335",
+        "to": "#583722"
+      }
+    },
+    {
+      "title": "夏のドキドキ",
+      "artist": "never young beach",
+      "album": "A GOOD TIME",
+      "releaseYear": 2017,
+      "reason": "新しい出会いの一曲に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/b4/18/7f/b4187fe9-51df-f7c2-b8ec-7c0802c086a5/VEATP-34344.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E3%83%89%E3%82%AD%E3%83%89%E3%82%AD/1249256517?i=1249256527&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#823e35",
+        "to": "#582822"
+      }
+    },
+    {
+      "title": "ふたりごと",
+      "artist": "iri",
+      "album": "ふたりごと - Single",
+      "releaseYear": 2025,
+      "reason": "深夜に沁みる再会の一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:42:34.000Z",
+        "lastPlayedAt": "2026-06-03T00:08:03.000Z",
+        "libraryRank": null,
+        "playCount": 47
+      },
+      "bg": {
+        "from": "#336084",
+        "to": "#214059"
+      }
+    }
+  ]
+}
