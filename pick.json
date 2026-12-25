@@ -1,1 +1,66 @@
-{"pickedAt":"2026-12-25T20:05:12.528Z","timeBand":"朝","songs":[{"title":"ふたりごと","artist":"iri","album":"ふたりごと - Single","releaseYear":2025,"reason":"久々の掘り起こし","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-15T15:42:34.000Z","lastPlayedAt":"2026-06-03T00:08:03.000Z","libraryRank":null,"playCount":47},"bg":{"from":"#336084","to":"#214059"}},{"title":"エイリアンズ","artist":"KIRINJI","album":"3","releaseYear":2000,"reason":"初めてのKIRINJI","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/66/37/f2/6637f21a-7a52-6072-62af-6009a6f5bd48/dj.nssfghzp.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%82%A8%E3%82%A4%E3%83%AA%E3%82%A2%E3%83%B3%E3%82%BA/258411790?i=258412002&uo=4","isNew":true,"stats":null,"bg":{"from":"#7c513c","to":"#543527"}},{"title":"808","artist":"Suchmos","album":"THE ASHTRAY","releaseYear":2018,"reason":"Suchmosの新発見","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e2/c6/f7/e2c6f7c6-a5ca-af8f-1fa5-d80f897b149e/jacket_KSXX01695B00Z_550.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/808/1538172233?i=1538172234&uo=4","isNew":true,"stats":null,"bg":{"from":"#705047","to":"#4c352f"}}]}
+{
+  "pickedAt": "2026-12-25T21:00:41.402Z",
+  "timeBand": "朝",
+  "songs": [
+    {
+      "title": "夏夜のマジック",
+      "artist": "indigo la End",
+      "album": "悲しくなる前に - Single",
+      "releaseYear": 2015,
+      "reason": "朝の空気に合う一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8b/70/27/8b7027d3-e6b4-b715-bbc8-17d54db905ba/825646081790.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%A4%8F%E5%A4%9C%E3%81%AE%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF/1000136723?i=1000136914&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-07-09T06:09:45.000Z",
+        "lastPlayedAt": "2026-11-28T06:55:18.000Z",
+        "libraryRank": null,
+        "playCount": 47
+      },
+      "bg": {
+        "from": "#504375",
+        "to": "#352c4f"
+      }
+    },
+    {
+      "title": "Wherever you are",
+      "artist": "ONE OK ROCK",
+      "album": "Nicheシンドローム",
+      "releaseYear": 2010,
+      "reason": "朝に沁みる名曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/f4/a1/53f4a1a3-ae4f-2406-2e89-f49e8a3d1ec1/25UMGIM89645.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/wherever-you-are/1838917127?i=1838917139&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:26:25.000Z",
+        "lastPlayedAt": "2026-11-17T04:59:51.000Z",
+        "libraryRank": 2,
+        "playCount": 143
+      },
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "ふたりごと",
+      "artist": "iri",
+      "album": "ふたりごと - Single",
+      "releaseYear": 2025,
+      "reason": "久々の再会にぴったり",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:42:34.000Z",
+        "lastPlayedAt": "2026-06-03T00:08:03.000Z",
+        "libraryRank": null,
+        "playCount": 47
+      },
+      "bg": {
+        "from": "#336084",
+        "to": "#214059"
+      }
+    }
+  ]
+}
