@@ -1,1 +1,66 @@
-{"pickedAt":"2026-12-26T14:01:01.597Z","timeBand":"夜","songs":[{"title":"Letting Go","artist":"ONE OK ROCK","album":"Eye of the Storm","releaseYear":2019,"reason":"久しぶりの上位曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/b3/1117b383-44e1-cd43-e8b7-598ea880917e/25UMGIM89658.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/letting-go/1839482498?i=1839482899&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-08T13:58:29.000Z","lastPlayedAt":"2026-10-16T20:28:42.000Z","libraryRank":5,"playCount":129},"bg":{"from":"#3c5e7b","to":"#273f53"}},{"title":"HERO","artist":"Vaundy","album":"裸の勇者 - EP","releaseYear":2022,"reason":"夜に合うVaundy","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/8b/c9/798bc942-3a35-7796-b16a-b6bccc85757f/4547366545098.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/hero/1600223382?i=1600223390&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2024-08-09T09:13:08.000Z","lastPlayedAt":"2026-11-01T10:36:23.000Z","libraryRank":null,"playCount":69},"bg":{"from":"#843335","to":"#592122"}},{"title":"me me she","artist":"RADWIMPS","album":"RADWIMPS 4 ~おかずのごはん~","releaseYear":2006,"reason":"歌詞が刺さる夜","art":"https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c8/f6/3d/c8f63de5-5ac1-4ad2-4c08-734db83981d0/00600406415196.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/me-me-she/1440625605?i=1440625609&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-15T15:41:53.000Z","lastPlayedAt":"2026-11-17T06:40:59.000Z","libraryRank":null,"playCount":85},"bg":{"from":"#406c77","to":"#2a4950"}}]}
+{
+  "pickedAt": "2026-12-26T15:00:56.406Z",
+  "timeBand": "深夜",
+  "songs": [
+    {
+      "title": "Pierce",
+      "artist": "ONE OK ROCK",
+      "album": "残響リファレンス",
+      "releaseYear": 2011,
+      "reason": "半年ぶりの掘り起こし",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/de/4b/70de4b67-1049-388f-3c3d-079515e5eb45/25UMGIM89649.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/pierce/1838917940?i=1838917956&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-08T14:17:05.000Z",
+        "lastPlayedAt": "2026-05-29T06:48:35.000Z",
+        "libraryRank": 6,
+        "playCount": 128
+      },
+      "bg": {
+        "from": "#845533",
+        "to": "#593921"
+      }
+    },
+    {
+      "title": "Tiny Pieces",
+      "artist": "ONE OK ROCK",
+      "album": "DETOX",
+      "releaseYear": 2025,
+      "reason": "秋以来、夜に合う一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/7a/b4/397ab414-2b1f-c016-ca0f-248828eb0631/075679624505.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/tiny-pieces/1783002566?i=1783002578&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2025-02-24T06:13:10.000Z",
+        "lastPlayedAt": "2026-10-14T17:18:38.000Z",
+        "libraryRank": 10,
+        "playCount": 97
+      },
+      "bg": {
+        "from": "#4e576a",
+        "to": "#333a47"
+      }
+    },
+    {
+      "title": "惑星",
+      "artist": "Enfants",
+      "album": "E. - EP",
+      "releaseYear": 2024,
+      "reason": "よく聴く定番を夜に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d0/4b/aa/d04baa3d-5611-36cc-a4e4-eb7fcc4d6788/4525853500898.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%83%91%E6%98%9F/1725168768?i=1725168770&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2024-01-24T13:12:02.000Z",
+        "lastPlayedAt": "2026-12-22T07:38:56.000Z",
+        "libraryRank": 14,
+        "playCount": 92
+      },
+      "bg": {
+        "from": "#6f5048",
+        "to": "#4b3530"
+      }
+    }
+  ]
+}
