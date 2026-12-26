@@ -1,1 +1,61 @@
-{"pickedAt": "2026-12-26T08:00:04.425Z", "timeBand": "夕方", "songs": [{"title": "ふたりごと", "artist": "iri", "album": "ふたりごと - Single", "releaseYear": 2025, "reason": "久しぶりに聴きたい一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a5/8e/13a58e51-16ea-842e-b0a4-fad75a8469a8/4547366788389.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E3%81%B5%E3%81%9F%E3%82%8A%E3%81%94%E3%81%A8/1851166285?i=1851166286&uo=4", "isNew": false, "stats": {"addedToLibraryAt": "2023-06-15T15:42:34.000Z", "lastPlayedAt": "2026-06-03T00:08:03.000Z", "libraryRank": null, "playCount": 47}, "bg": {"from": "#336084", "to": "#214059"}}, {"title": "ハルノヒ", "artist": "あいみょん", "album": "おいしいパスタがあると聞いて", "releaseYear": 2019, "reason": "夕方に合う新しい一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/94/65/50/94655099-7651-8772-6cf7-46a5b9eaf6cb/190295171094.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%83%AB%E3%83%8E%E3%83%92/1525539754?i=1525540116&uo=4", "isNew": true, "stats": null, "bg": {"from": "#72643b", "to": "#4e4327"}}, {"title": "ひまわりの約束", "artist": "秦 基博", "album": "All Time Best ハタモトヒロ (はじめまして盤)", "releaseYear": 2014, "reason": "夕方に寄り添う一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/49/56/9b4956c5-22b9-6c33-0f6f-791beffc6ee5/00602557664881.rgb.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E3%81%B2%E3%81%BE%E3%82%8F%E3%82%8A%E3%81%AE%E7%B4%84%E6%9D%9F/1440865171?i=1440865459&uo=4", "isNew": true, "stats": null, "bg": {"from": "#6e682b", "to": "#4c481c"}}]}
+{
+  "pickedAt": "2026-12-26T09:00:08.610Z",
+  "timeBand": "夕方",
+  "songs": [
+    {
+      "title": "紫陽花",
+      "artist": "PEOPLE 1",
+      "album": "紫陽花 - Single",
+      "releaseYear": 2022,
+      "reason": "久しぶりに聴く定番の一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/b3/16/80b3164f-a6d5-e42f-2613-d99a121af68c/4547366570489.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%B4%AB%E9%99%BD%E8%8A%B1/1629869306?i=1629869309&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:33:44.000Z",
+        "lastPlayedAt": "2026-08-11T06:09:35.000Z",
+        "libraryRank": 3,
+        "playCount": 133
+      },
+      "bg": {
+        "from": "#334a84",
+        "to": "#213159"
+      }
+    },
+    {
+      "title": "ただ君に晴れ",
+      "artist": "ヨルシカ",
+      "album": "負け犬にアンコールはいらない",
+      "releaseYear": 2018,
+      "reason": "夕方に合う爽やかな新曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e3/e5/7a/e3e57a00-ed2d-69d6-bf00-347d7c37f3bd/PA00074572_0_90261_jacket.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%81%9F%E3%81%A0%E5%90%9B%E3%81%AB%E6%99%B4%E3%82%8C/1648875799?i=1648876333&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#334784",
+        "to": "#212f59"
+      }
+    },
+    {
+      "title": "Renegades (Piano Version)",
+      "artist": "ONE OK ROCK",
+      "album": "Renegades (Piano Version) - Single",
+      "releaseYear": 2021,
+      "reason": "久しぶりのピアノ版",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8b/80/cb/8b80cb33-73db-59ed-4836-783bf13cf2f7/075679776891.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/renegades-piano-version/1579056619?i=1579056620&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-08T14:16:47.000Z",
+        "lastPlayedAt": "2026-05-15T07:46:10.000Z",
+        "libraryRank": 7,
+        "playCount": 113
+      },
+      "bg": {
+        "from": "#386e2b",
+        "to": "#254c1c"
+      }
+    }
+  ]
+}
