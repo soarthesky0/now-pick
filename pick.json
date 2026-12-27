@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-27T13:59:13.361Z","timeBand":"夜","songs":[{"title":"あいでいて","artist":"Tele","album":"あいでいて - Single","releaseYear":2025,"reason":"夜に寄り添うTeleの定番","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/a3/e4/69a3e42f-d655-4e68-5582-4091889a28a5/TFDS-01265.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%81%82%E3%81%84%E3%81%A7%E3%81%84%E3%81%A6/1846794529?i=1846794530&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2025-11-12T06:52:04.000Z","lastPlayedAt":"2026-12-21T01:53:24.000Z","libraryRank":21,"playCount":86},"bg":{"from":"#423384","to":"#2b2159"}},{"title":"君に金星","artist":"PEOPLE 1","album":"星巡り、君に金星","releaseYear":2024,"reason":"掘り起こしのPEOPLE 1","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/00/18/ca/0018ca61-3376-03a1-fd4c-303a133da689/4547366660456.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E5%90%9B%E3%81%AB%E9%87%91%E6%98%9F/1720332509?i=1720333004&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2024-01-09T19:18:37.000Z","lastPlayedAt":"2026-05-16T03:14:20.000Z","libraryRank":null,"playCount":58},"bg":{"from":"#333f84","to":"#212959"}},{"title":"髑髏と花 (дети)","artist":"ROTH BART BARON","album":"HOWL","releaseYear":2022,"reason":"久しぶりの一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1c/72/28/1c7228c3-afeb-6d65-54b4-69f44dbdbee0/4580789500770.png/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E9%AB%91%E9%AB%8F%E3%81%A8%E8%8A%B1-%D0%B4%D0%B5%D1%82%D0%B8/1647638223?i=1647638234&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-11-05T15:47:32.000Z","lastPlayedAt":"2026-08-29T08:32:47.000Z","libraryRank":18,"playCount":89},"bg":{"from":"#2e6f75","to":"#1e4c50"}}]}
+{
+  "pickedAt": "2026-12-27T15:01:27.817Z",
+  "timeBand": "深夜",
+  "songs": [
+    {
+      "title": "Letting Go",
+      "artist": "ONE OK ROCK",
+      "album": "Eye of the Storm",
+      "releaseYear": 2019,
+      "reason": "夜に合う久々の定番",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/b3/1117b383-44e1-cd43-e8b7-598ea880917e/25UMGIM89658.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/letting-go/1839482498?i=1839482899&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-08T13:58:29.000Z",
+        "lastPlayedAt": "2026-10-16T20:28:42.000Z",
+        "libraryRank": 5,
+        "playCount": 129
+      },
+      "bg": {
+        "from": "#3c5e7b",
+        "to": "#273f53"
+      }
+    },
+    {
+      "title": "火傷に雨",
+      "artist": "君島大空",
+      "album": "縫層",
+      "releaseYear": 2020,
+      "reason": "君島大空の夜向き新曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/08/16/61/08166161-2b43-6057-28fd-b1d7bb5f512d/4526180539315_APLS2010_JK.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%81%AB%E5%82%B7%E3%81%AB%E9%9B%A8/1536721801?i=1536721986&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#506367",
+        "to": "#354245"
+      }
+    },
+    {
+      "title": "Tropical Therapy",
+      "artist": "ONE OK ROCK",
+      "album": "DETOX",
+      "releaseYear": 2025,
+      "reason": "春以来の掘り起こし",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/39/7a/b4/397ab414-2b1f-c016-ca0f-248828eb0631/075679624505.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/tropical-therapy/1783002566?i=1783002570&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2025-02-24T06:13:10.000Z",
+        "lastPlayedAt": "2026-04-04T02:29:08.000Z",
+        "libraryRank": null,
+        "playCount": 65
+      },
+      "bg": {
+        "from": "#4e576a",
+        "to": "#333a47"
+      }
+    }
+  ]
+}
