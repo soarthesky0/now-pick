@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-28T00:10:20.759Z","timeBand":"朝","songs":[{"title":"ロストマン","artist":"BUMP OF CHICKEN","album":"ユグドラシル","releaseYear":2004,"reason":"埋もれたBUMPの曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c4/5a/61/c45a6164-0450-03c7-56d8-654a21de65d0/TFCC-86171WW.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%AD%E3%82%B9%E3%83%88%E3%83%9E%E3%83%B3/1464634866?i=1464634879&uo=4","isNew":false,"stats":null,"bg":{"from":"#343436","to":"#1f1f21"}},{"title":"Family Song","artist":"星野源","album":"POP VIRUS","releaseYear":2018,"reason":"朝に合う新しい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/7d/9c/ca7d9ca5-8567-8ab7-19e0-960f47e55e05/VICL-65085.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/family-song/1444990715?i=1444990840&uo=4","isNew":true,"stats":null,"bg":{"from":"#6e6349","to":"#4a4230"}},{"title":"プラネタリウム","artist":"BUMP OF CHICKEN","album":"orbital period","releaseYear":2007,"reason":"久しぶりのBUMPの曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/69/45/86/694586f7-72c8-56f8-7097-6d55e7ea248a/dj.ooaxtiay.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%97%E3%83%A9%E3%83%8D%E3%82%BF%E3%83%AA%E3%82%A6%E3%83%A0/1464635737?i=1464635742&uo=4","isNew":false,"stats":null,"bg":{"from":"#335d84","to":"#213e59"}}]}
+{
+  "pickedAt": "2026-12-28T01:00:31.766Z",
+  "timeBand": "昼",
+  "songs": [
+    {
+      "title": "怪獣",
+      "artist": "PEOPLE 1",
+      "album": "怪獣 - Single",
+      "releaseYear": 2021,
+      "reason": "久しぶりに聴く49回再生曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f4/8a/43/f48a43f6-2776-1ac0-41c1-fb179edf5f2c/4547366530391.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3/1585662819?i=1585662830&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:33:16.000Z",
+        "lastPlayedAt": "2026-05-16T22:34:20.000Z",
+        "libraryRank": null,
+        "playCount": 49
+      },
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "八月の詩情",
+      "artist": "Lamp",
+      "album": "八月の詩情 - EP",
+      "releaseYear": 2010,
+      "reason": "朝に合う新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/1f/f5/93/1ff5936f-6753-3388-47d9-477f44cc680f/4521640105239_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%85%AB%E6%9C%88%E3%81%AE%E8%A9%A9%E6%83%85/1486326934?i=1486327402&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#764f41",
+        "to": "#50342b"
+      }
+    },
+    {
+      "title": "クレイジークレーマー",
+      "artist": "andymori",
+      "album": "ファンファーレと熱狂",
+      "releaseYear": 2010,
+      "reason": "andymoriを久しぶりに",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/38/be/a138be27-630d-4ba1-5f23-aa1ef05d7f42/4538182057049.png/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AC%E3%82%A4%E3%82%B8%E3%83%BC%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%9E%E3%83%BC/347792597?i=347792630&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": null,
+        "lastPlayedAt": "2026-12-15T09:35:32.000Z",
+        "libraryRank": null,
+        "playCount": 14
+      },
+      "bg": {
+        "from": "#805538",
+        "to": "#563924"
+      }
+    }
+  ]
+}
