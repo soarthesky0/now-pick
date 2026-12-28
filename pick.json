@@ -1,65 +1,55 @@
 {
-  "pickedAt": "2026-12-28T04:02:34.524Z",
+  "pickedAt": "2026-12-28T05:00:31.421Z",
   "timeBand": "昼",
   "songs": [
     {
-      "title": "Broken Heart of Gold (Acoustic)",
-      "artist": "ONE OK ROCK",
-      "album": "Broken Heart of Gold (Acoustic) - Single",
+      "title": "traveling (Remastered 2018)",
+      "artist": "宇多田ヒカル",
+      "album": "DEEP RIVER (2018 Remastered Album)",
+      "releaseYear": 2001,
+      "reason": "昼の気分転換に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/d0/75/99d0758c-cc9e-81e4-1fd0-cc1e1dabc8c7/00602577312663.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/traveling-remastered-2018/1444573229?i=1444573361&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "名もなき詩",
+      "artist": "Mr.Children",
+      "album": "Mr.Children 1996-2000",
+      "releaseYear": 1996,
+      "reason": "昼に合う新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/7e/5e/9b7e5e86-e4fa-722c-58ec-2a46f4da5445/dj.toijfdmn.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%90%8D%E3%82%82%E3%81%AA%E3%81%8D%E8%A9%A9/1374996896?i=1374997554&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "わたしの音",
+      "artist": "大森元貴",
+      "album": "French - Single",
       "releaseYear": 2021,
-      "reason": "久しぶりに聴きたい一曲",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/d0/c2/95d0c293-dac5-d796-2c80-b71615052a32/075679776853.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/broken-heart-of-gold-acoustic/1574225703?i=1574225704&uo=4",
+      "reason": "よく聴いた曲を再び",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/1c/b7/501cb75f-cb9c-b02b-f266-cb6a9b65fe6d/21UMGIM10630.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%8F%E3%81%9F%E3%81%97%E3%81%AE%E9%9F%B3/1553388375?i=1553388702&uo=4",
       "isNew": false,
       "stats": {
-        "addedToLibraryAt": "2023-06-15T15:24:30.000Z",
-        "lastPlayedAt": "2026-07-15T13:43:28.000Z",
-        "libraryRank": 19,
-        "playCount": 89
+        "addedToLibraryAt": "2023-06-27T07:03:13.000Z",
+        "lastPlayedAt": "2026-12-21T04:55:31.000Z",
+        "libraryRank": 17,
+        "playCount": 90
       },
       "bg": {
-        "from": "#387231",
-        "to": "#254e20"
-      }
-    },
-    {
-      "title": "All Mine",
-      "artist": "ONE OK ROCK",
-      "album": "人生×僕=",
-      "releaseYear": 2013,
-      "reason": "よく聴いた一曲を再び",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/69/70/1d697006-121e-1774-d871-31fc0cf7abfa/25UMGIM89650.rgb.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/all-mine/1838917460?i=1838917477&uo=4",
-      "isNew": false,
-      "stats": {
-        "addedToLibraryAt": "2023-06-15T15:21:08.000Z",
-        "lastPlayedAt": "2026-12-20T19:24:58.000Z",
-        "libraryRank": 12,
-        "playCount": 95
-      },
-      "bg": {
-        "from": "#505767",
-        "to": "#353a45"
-      }
-    },
-    {
-      "title": "I See Fire",
-      "artist": "エド・シーラン",
-      "album": "The Hobbit: The Desolation of Smaug (Original Motion Picture Soundtrack) [Special Edition]",
-      "releaseYear": 2013,
-      "reason": "最近追加した一曲",
-      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/fe/bd/e8febdf5-df0d-1a43-cfe8-1776ce33241c/794043173561.jpg/600x600bb.jpg",
-      "url": "https://music.apple.com/jp/album/i-see-fire/1454321697?i=1454321725&uo=4",
-      "isNew": false,
-      "stats": {
-        "addedToLibraryAt": "2026-12-27T20:25:35.000Z",
-        "lastPlayedAt": null,
-        "libraryRank": null,
-        "playCount": null
-      },
-      "bg": {
-        "from": "#68496f",
-        "to": "#46304b"
+        "from": "#6e622b",
+        "to": "#4c441c"
       }
     }
   ]
