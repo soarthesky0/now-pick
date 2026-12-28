@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-28T21:02:21.426Z","timeBand":"朝","songs":[{"title":"Wasted Nights","artist":"ONE OK ROCK","album":"Eye of the Storm","releaseYear":2019,"reason":"朝に聴くライブラリ曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/b3/1117b383-44e1-cd43-e8b7-598ea880917e/25UMGIM89658.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/wasted-nights/1839482498?i=1839482888&uo=4","isNew":false,"stats":null,"bg":{"from":"#3c5e7b","to":"#273f53"}},{"title":"ファンファーレ","artist":"sumika","album":"Chime","releaseYear":2018,"reason":"朝の始まりに合う一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/31/5e/60/315e603f-abc1-209d-8399-ddcd314fb88f/jacket_SRXX03066B00Z_550.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%95%E3%82%A1%E3%83%B3%E3%83%95%E3%82%A1%E3%83%BC%E3%83%AC/1538283387?i=1538283389&uo=4","isNew":false,"stats":null,"bg":{"from":"#76672e","to":"#51461e"}},{"title":"ピースサイン - Peace Sign","artist":"米津玄師","album":"ピースサイン - Peace Sign - EP","releaseYear":2017,"reason":"米津玄師の新しい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/a2/60/65/a260650f-8967-2697-ff52-ef65589ab38f/jacket_SRCL09458B00Z_550.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%94%E3%83%BC%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%B3-peace-sign/1537458309?i=1537458310&uo=4","isNew":true,"stats":null,"bg":{"from":"#833438","to":"#592224"}}]}
+{
+  "pickedAt": "2026-12-28T22:03:57.496Z",
+  "timeBand": "朝",
+  "songs": [
+    {
+      "title": "Dying Star",
+      "artist": "Enfants",
+      "album": "Dying Star - Single",
+      "releaseYear": 2025,
+      "reason": "高評価だったお気に入り",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/6d/87/c56d87a4-8f9d-c97b-0c96-1ef899859ddd/4525853644592.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/dying-star/1790436818?i=1790436819&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2025-01-29T14:55:29.000Z",
+        "lastPlayedAt": "2026-12-24T12:30:47.000Z",
+        "libraryRank": 4,
+        "playCount": 130
+      },
+      "bg": {
+        "from": "#755242",
+        "to": "#4f362b"
+      }
+    },
+    {
+      "title": "街",
+      "artist": "米津玄師",
+      "album": "diorama",
+      "releaseYear": 2012,
+      "reason": "朝に合う静かな一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/60/bf/34/60bf34af-a381-79f9-936a-2ac7d64013db/4571192983229.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E8%A1%97/1238071672?i=1238071673&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-08T19:25:38.000Z",
+        "lastPlayedAt": "2026-12-24T13:03:56.000Z",
+        "libraryRank": 25,
+        "playCount": 85
+      },
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "拝啓、親愛なる君へ",
+      "artist": "Novelbright",
+      "album": "「EN.」",
+      "releaseYear": 2019,
+      "reason": "好みに近い新しい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/50/d3/32/50d332f6-b6d2-3b46-26ca-525f5aae2153/EPM-10002.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%8B%9D%E5%95%93-%E8%A6%AA%E6%84%9B%E3%81%AA%E3%82%8B%E5%90%9B%E3%81%B8/1475725595?i=1475725605&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#724653",
+        "to": "#4d2e37"
+      }
+    }
+  ]
+}
