@@ -1,1 +1,66 @@
-{"pickedAt": "2026-12-30T00:00:42.309Z", "timeBand": "朝", "songs": [{"title": "本と彗星", "artist": "Mrs. GREEN APPLE", "album": "POPS", "releaseYear": 2026, "reason": "埋もれたミセスを朝に", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E6%9C%AC%E3%81%A8%E5%BD%97%E6%98%9F/6808172946?i=6808173138&uo=4", "isNew": false, "stats": {"addedToLibraryAt": null, "lastPlayedAt": "2026-12-18T13:02:57.000Z", "libraryRank": null, "playCount": 12}, "bg": {"from": "#5d6a3a", "to": "#3f4826"}}, {"title": "すごい速さ", "artist": "andymori", "album": "andymori", "releaseYear": 2009, "reason": "andymoriの疾走感を朝に", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/d4/66/d7d46625-18ec-ef50-c972-f91cfa9a75ab/4580159021126.png/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E3%81%99%E3%81%94%E3%81%84%E9%80%9F%E3%81%95/302515876?i=302515888&uo=4", "isNew": true, "stats": null, "bg": {"from": "#76672e", "to": "#51461e"}}, {"title": "66号線", "artist": "BUMP OF CHICKEN", "album": "COSMONAUT", "releaseYear": 2010, "reason": "静かなBUMPで朝を始める", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/47/71/a4477114-1485-4a36-3c7a-be5befa1f21d/TFCC-86347WW.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/66%E5%8F%B7%E7%B7%9A/1464635447?i=1464635487&uo=4", "isNew": false, "stats": {"addedToLibraryAt": "2026-12-01T16:19:47.000Z", "lastPlayedAt": "2026-12-18T20:57:40.000Z", "libraryRank": null, "playCount": 2}, "bg": {"from": "#2b6e4a", "to": "#1c4c32"}}]}
+{
+  "pickedAt": "2026-12-30T00:59:34.598Z",
+  "timeBand": "朝",
+  "songs": [
+    {
+      "title": "常夜燈",
+      "artist": "PEOPLE 1",
+      "album": "常夜燈 - Single",
+      "releaseYear": 2020,
+      "reason": "久しぶりのPEOPLE 1",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/67/ba/7e67baa7-7627-30fc-9867-adac0ee52d9a/859755970720_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%B8%B8%E5%A4%9C%E7%87%88/1522458185?i=1522458306&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:32:19.000Z",
+        "lastPlayedAt": "2026-06-03T00:28:05.000Z",
+        "libraryRank": null,
+        "playCount": 45
+      },
+      "bg": {
+        "from": "#76642e",
+        "to": "#51441e"
+      }
+    },
+    {
+      "title": "髑髏と花 (дети)",
+      "artist": "ROTH BART BARON",
+      "album": "HOWL",
+      "releaseYear": 2022,
+      "reason": "朝に静かに響く一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1c/72/28/1c7228c3-afeb-6d65-54b4-69f44dbdbee0/4580789500770.png/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E9%AB%91%E9%AB%8F%E3%81%A8%E8%8A%B1-%D0%B4%D0%B5%D1%82%D0%B8/1647638223?i=1647638234&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-11-05T15:47:32.000Z",
+        "lastPlayedAt": "2026-08-29T08:32:47.000Z",
+        "libraryRank": 18,
+        "playCount": 89
+      },
+      "bg": {
+        "from": "#2e6f75",
+        "to": "#1e4c50"
+      }
+    },
+    {
+      "title": "Panspermia",
+      "artist": "Siip",
+      "album": "Siip",
+      "releaseYear": 2021,
+      "reason": "埋もれていたSiip",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/32/36/7b3236d7-da63-d032-c893-52784d983d5d/21UM1IM24235.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/panspermia/1589746981?i=1589747425&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-24T13:00:01.000Z",
+        "lastPlayedAt": "2026-05-27T01:32:59.000Z",
+        "libraryRank": null,
+        "playCount": 65
+      },
+      "bg": {
+        "from": "#676944",
+        "to": "#45472d"
+      }
+    }
+  ]
+}
