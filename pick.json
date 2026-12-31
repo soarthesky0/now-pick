@@ -1,1 +1,61 @@
-{"pickedAt":"2026-12-31T22:00:29.693Z","timeBand":"朝","songs":[{"title":"点描の唄 (feat. 井上苑子)","artist":"Mrs. GREEN APPLE","album":"Attitude (Expanded Edition)","releaseYear":2019,"reason":"朝に久しぶりに","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E7%82%B9%E6%8F%8F%E3%81%AE%E5%94%84-feat-%E4%BA%95%E4%B8%8A%E8%8B%91%E5%AD%90/1606368929?i=1606370505&uo=4","isNew":false,"stats":null,"bg":{"from":"#7e3f39","to":"#552925"}},{"title":"打上花火","artist":"DAOKO×米津玄師","album":"THANK YOU BLUE","releaseYear":2017,"reason":"久しぶりの1曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/e4/84/c6/e484c611-660c-1250-d271-ab8569134c1b/TFCC-86625WW.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%89%93%E4%B8%8A%E8%8A%B1%E7%81%AB/1317721891?i=1317721894&uo=4","isNew":false,"stats":null,"bg":{"from":"#335484","to":"#213859"}},{"title":"Shout Baby","artist":"緑黄色社会","album":"SINGALONG","releaseYear":2020,"reason":"近い新曲として","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/f9/eb/0cf9eb76-63b7-820d-6756-7e693e114b45/jacket_ESCL05378B00Z_550.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/shout-baby/1538137544?i=1538137550&uo=4","isNew":true,"stats":null,"bg":{"from":"#776341","to":"#50422a"}}]}
+{
+  "pickedAt": "2026-12-31T23:02:22.428Z",
+  "timeBand": "朝",
+  "songs": [
+    {
+      "title": "シザースタンド",
+      "artist": "RADWIMPS",
+      "album": "ドリーマーズ・ハイ - Single",
+      "releaseYear": 2013,
+      "reason": "最近の熱をもう一度",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/83/4c/ce834ce9-2a4e-afc6-d27c-dc24b1bce8ed/13UABIM58962.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%B7%E3%82%B6%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89/1445855987?i=1445855989&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2026-01-30T17:06:24.000Z",
+        "lastPlayedAt": "2026-12-24T22:47:16.000Z",
+        "libraryRank": null,
+        "playCount": 44
+      },
+      "bg": {
+        "from": "#72623c",
+        "to": "#4d4227"
+      }
+    },
+    {
+      "title": "ハイパーベンチレイション",
+      "artist": "RADWIMPS",
+      "album": "携帯電話 - Single",
+      "releaseYear": 2010,
+      "reason": "勢いのある一曲を",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/84/17/92/841792f7-d0dd-debf-1227-0bd7521b81d3/05099964642550.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%83%8F%E3%82%A4%E3%83%91%E3%83%BC%E3%83%99%E3%83%B3%E3%83%81%E3%83%AC%E3%82%A4%E3%82%B7%E3%83%A7%E3%83%B3/720569638?i=720569789&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2024-04-06T12:35:34.000Z",
+        "lastPlayedAt": "2026-12-24T21:30:20.000Z",
+        "libraryRank": null,
+        "playCount": 25
+      },
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "Summer Soul",
+      "artist": "cero",
+      "album": "Obscure Ride",
+      "releaseYear": 2015,
+      "reason": "軽やかな新しさで朝に",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/45/cd/8c45cd2f-1145-0746-4fd0-e526bf3c73a9/4538182529881.png/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/summer-soul/994807575?i=994807584&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#745744",
+        "to": "#4e3a2c"
+      }
+    }
+  ]
+}
