@@ -1,1 +1,51 @@
-{"pickedAt": "2027-01-01T19:00:23.110Z", "timeBand": "深夜", "songs": [{"title": "砂漠の舟", "artist": "Tele", "album": "「残像の愛し方、或いはそれによって産み落ちた自身の歪さを、受け入れる為に僕たちが過ごす寄る辺の無い幾つかの日々について。」", "releaseYear": 2025, "reason": "深夜に似合うTeleの一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/5f/be/5b5fbe0b-34e6-8092-f115-4204bd2bfdcc/PPTF-8174.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E7%A0%82%E6%BC%A0%E3%81%AE%E8%88%9F/1804255334?i=1804255535&uo=4", "isNew": false, "stats": {"addedToLibraryAt": "2025-05-11T05:57:55.000Z", "lastPlayedAt": "2026-12-25T00:38:50.000Z", "libraryRank": null, "playCount": 48}, "bg": {"from": "#4e5f69", "to": "#343f47"}}, {"title": "修羅場", "artist": "東京事変", "album": "総合", "releaseYear": 2021, "reason": "深夜に刺さる新しい一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7b/fc/72/7bfc72f1-9e16-0b6e-53aa-a51d48d7164a/21UM1IM33616.rgb.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E4%BF%AE%E7%BE%85%E5%A0%B4/1594482558?i=1594482571&uo=4", "isNew": true, "stats": null, "bg": {"from": "#775840", "to": "#513a2a"}}, {"title": "残像の愛し方", "artist": "Tele", "album": "残像の愛し方 - Single", "releaseYear": 2025, "reason": "深夜に残るTeleの一曲", "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/ba/57/ccba57a9-ddc0-6097-db93-cd8d5dd20e70/TFDS-01158.jpg/600x600bb.jpg", "url": "https://music.apple.com/jp/album/%E6%AE%8B%E5%83%8F%E3%81%AE%E6%84%9B%E3%81%97%E6%96%B9/1796305699?i=1796305700&uo=4", "isNew": false, "stats": {"addedToLibraryAt": null, "lastPlayedAt": "2026-12-25T02:11:31.000Z", "libraryRank": null, "playCount": 46}, "bg": {"from": "#343436", "to": "#1f1f21"}}]}
+{
+  "pickedAt": "2027-01-01T20:00:52.230Z",
+  "timeBand": "朝",
+  "songs": [
+    {
+      "title": "灰色と青 ( + 菅田将暉 )",
+      "artist": "米津玄師 & 菅田 将暉",
+      "album": "BOOTLEG",
+      "releaseYear": 2017,
+      "reason": "朝に聴く米津玄師の一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/7a/5e/1b7a5e77-b0c4-6e32-f3ee-c09c70f8378e/jacket_SRCL09571B00Z_550.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%81%B0%E8%89%B2%E3%81%A8%E9%9D%92-%E8%8F%85%E7%94%B0%E5%B0%86%E6%9A%89/1538275115?i=1538275671&uo=4",
+      "isNew": false,
+      "stats": null,
+      "bg": {
+        "from": "#7f3d39",
+        "to": "#562725"
+      }
+    },
+    {
+      "title": "オーダーメイド",
+      "artist": "RADWIMPS",
+      "album": "アルトコロニーの定理",
+      "releaseYear": 2008,
+      "reason": "久しぶりのRADWIMPS",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/66/d0/bf66d068-4821-4c59-64c3-842667dd0230/13UAEIM76610.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%BC%E3%83%80%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89/1440798189?i=1440799104&uo=4",
+      "isNew": false,
+      "stats": null,
+      "bg": {
+        "from": "#343436",
+        "to": "#1f1f21"
+      }
+    },
+    {
+      "title": "疾走",
+      "artist": "きのこ帝国",
+      "album": "フェイクワールドワンダーランド",
+      "releaseYear": 2014,
+      "reason": "きのこ帝国を新しく聴く",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/9b/9d/729b9d62-adde-2ae0-29d6-210acb6d540e/UKDZ0159.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%96%BE%E8%B5%B0/926192006?i=926192017&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#76662e",
+        "to": "#51451e"
+      }
+    }
+  ]
+}
