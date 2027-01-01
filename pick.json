@@ -1,1 +1,61 @@
-{"pickedAt":"2027-01-01T17:02:09.295Z","songs":[{"album":"ai/SOlate (Special Edition)","art":"https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/67/60/a1/6760a1a2-5806-dd49-dff9-6c42b6c09067/jacket_AIXX01159B00Z_550.jpg/600x600bb.jpg","artist":"ヒトリエ","bg":{"from":"#843360","to":"#592140"},"isNew":false,"reason":"深夜に沈むような一曲","releaseYear":2017,"stats":{"addedToLibraryAt":"2025-01-23T05:07:38.000Z","lastPlayedAt":"2026-12-18T12:52:08.000Z","libraryRank":null,"playCount":53},"title":"Namid[A]me","url":"https://music.apple.com/jp/album/namid-a-me/1535624506?i=1535624509&uo=4"},{"album":"Chevon","art":"https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/2b/c9/e92bc9c2-ee98-78c1-b3eb-bfeb93a5484e/ANTCD-A0000012636.jpg/600x600bb.jpg","artist":"Chevon","bg":{"from":"#7d3a3d","to":"#552628"},"isNew":false,"reason":"久しぶりに聴きたい一曲","releaseYear":2023,"stats":{"addedToLibraryAt":null,"lastPlayedAt":"2026-12-21T00:39:53.000Z","libraryRank":null,"playCount":35},"title":"ノックブーツ","url":"https://music.apple.com/jp/album/%E3%83%8E%E3%83%83%E3%82%AF%E3%83%96%E3%83%BC%E3%83%84/1729555023?i=1729555029&uo=4"},{"album":"スポーツ","art":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/92/c6/ab92c6f1-968b-0bd6-7d24-71e1e03528b1/00600406798114.rgb.jpg/600x600bb.jpg","artist":"東京事変","bg":{"from":"#71633d","to":"#4c4328"},"isNew":true,"reason":"新しい刺激になる一曲","releaseYear":2009,"stats":null,"title":"能動的三分間","url":"https://music.apple.com/jp/album/%E8%83%BD%E5%8B%95%E7%9A%84%E4%B8%89%E5%88%86%E9%96%93/1440775478?i=1440775841&uo=4"}],"timeBand":"深夜"}
+{
+  "pickedAt": "2027-01-01T18:00:22.802Z",
+  "timeBand": "深夜",
+  "songs": [
+    {
+      "title": "クダリ",
+      "artist": "Mrs. GREEN APPLE",
+      "album": "Attitude (Expanded Edition)",
+      "releaseYear": 2019,
+      "reason": "深夜にじっくり聴きたい",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/41/8b/2a418bf1-65d4-c9ac-07ee-e885d16f7a1b/21UM1IM54529.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%80%E3%83%AA/1606368929?i=1606369668&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-14T12:46:20.000Z",
+        "lastPlayedAt": "2026-12-29T16:45:20.000Z",
+        "libraryRank": 22,
+        "playCount": 87
+      },
+      "bg": {
+        "from": "#7e3f39",
+        "to": "#552925"
+      }
+    },
+    {
+      "title": "Letting Go",
+      "artist": "ONE OK ROCK",
+      "album": "Eye of the Storm",
+      "releaseYear": 2019,
+      "reason": "静かな深夜に沁みる一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/b3/1117b383-44e1-cd43-e8b7-598ea880917e/25UMGIM89658.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/letting-go/1839482498?i=1839482899&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-08T13:58:29.000Z",
+        "lastPlayedAt": "2026-10-16T20:28:42.000Z",
+        "libraryRank": 5,
+        "playCount": 129
+      },
+      "bg": {
+        "from": "#3c5e7b",
+        "to": "#273f53"
+      }
+    },
+    {
+      "title": "光るとき",
+      "artist": "羊文学",
+      "album": "our hope",
+      "releaseYear": 2022,
+      "reason": "新しく出会う羊文学",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/62/51/79/6251793c-83c9-2d0f-ec35-31d23153cd99/4547366557404.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%85%89%E3%82%8B%E3%81%A8%E3%81%8D/1615341464?i=1615341467&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#6b5b4d",
+        "to": "#483c33"
+      }
+    }
+  ]
+}
