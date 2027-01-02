@@ -1,1 +1,56 @@
-{"pickedAt":"2027-01-02T16:02:02.942Z","timeBand":"深夜","songs":[{"title":"ロックスター","artist":"Tele","album":"「残像の愛し方、或いはそれによって産み落ちた自身の歪さを、受け入れる為に僕たちが過ごす寄る辺の無い幾つかの日々について。」","releaseYear":2022,"reason":"深夜に刺さる一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/5f/be/5b5fbe0b-34e6-8092-f115-4204bd2bfdcc/PPTF-8174.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%AD%E3%83%83%E3%82%AF%E3%82%B9%E3%82%BF%E3%83%BC/1804255334?i=1804255337&uo=4","isNew":false,"stats":null,"bg":{"from":"#4e5f69","to":"#343f47"}},{"title":"桜の時","artist":"aiko","album":"桜の木の下","releaseYear":2000,"reason":"新しく出会う一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fd/15/d4/fd15d4e4-f556-0581-9fb0-fc6a0328c594/dj.fosphrnf.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%A1%9C%E3%81%AE%E6%99%82/1109978421?i=1109978629&uo=4","isNew":true,"stats":null,"bg":{"from":"#337084","to":"#214c59"}},{"title":"涙のふるさと","artist":"BUMP OF CHICKEN","album":"orbital period","releaseYear":2006,"reason":"久しぶりに聴きたい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/69/45/86/694586f7-72c8-56f8-7097-6d55e7ea248a/dj.ooaxtiay.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%B6%99%E3%81%AE%E3%81%B5%E3%82%8B%E3%81%95%E3%81%A8/1464635737?i=1464635753&uo=4","isNew":false,"stats":null,"bg":{"from":"#335d84","to":"#213e59"}}]}
+{
+  "pickedAt": "2027-01-02T17:03:22.346Z",
+  "timeBand": "深夜",
+  "songs": [
+    {
+      "title": "End of Beginning",
+      "artist": "Djo",
+      "album": "DECIDE",
+      "releaseYear": 2024,
+      "reason": "深夜に合う一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/58/bb/9d58bb3a-c6b5-4c3d-fbba-50872d2712f4/5056494917336.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/end-of-beginning/1632447652?i=1632448108&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": null,
+        "lastPlayedAt": "2027-01-02T09:39:07.000Z",
+        "libraryRank": null,
+        "playCount": 23
+      },
+      "bg": {
+        "from": "#354783",
+        "to": "#222f58"
+      }
+    },
+    {
+      "title": "ユリイカ",
+      "artist": "サカナクション",
+      "album": "834.194",
+      "releaseYear": 2019,
+      "reason": "深夜に合う新発見",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/83/ab/69/83ab69ab-265b-d5c5-cca3-3ad62d4e8be2/VICL-65194.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%83%A6%E3%83%AA%E3%82%A4%E3%82%AB/1465208767?i=1465208779&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#3a5f7e",
+        "to": "#254055"
+      }
+    },
+    {
+      "title": "カウボーイ",
+      "artist": "カネコアヤノ",
+      "album": "来世はアイドル",
+      "releaseYear": 2014,
+      "reason": "新しい出会いの一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6b/94/39/6b9439d7-1415-ffa3-df12-b9b1d459d8fa/4538182432136_cov.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%82%AB%E3%82%A6%E3%83%9C%E3%83%BC%E3%82%A4/867397468?i=867397544&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#69624e",
+        "to": "#474234"
+      }
+    }
+  ]
+}
