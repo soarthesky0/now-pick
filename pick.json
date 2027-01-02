@@ -1,1 +1,66 @@
-{"pickedAt":"2027-01-02T03:02:27.978Z","timeBand":"昼","songs":[{"title":"ピクニック","artist":"かりゆし58","album":"ピクニック - Single","releaseYear":2009,"reason":"久しぶりに聴きたい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/2b/fa/732bfaf0-e5cb-c9ea-4389-a9891f6fe76c/4582167076594.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%94%E3%82%AF%E3%83%8B%E3%83%83%E3%82%AF/1570503293?i=1570503423&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-10-05T23:41:55.000Z","lastPlayedAt":"2026-11-06T07:59:49.000Z","libraryRank":null,"playCount":69},"bg":{"from":"#497147","to":"#304c2f"}},{"title":"夏色","artist":"ゆず","album":"ゆず一家","releaseYear":1998,"reason":"昼に合う新しい一曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b5/5f/90/b55f90b8-ab04-5706-4351-ff08766c27cc/mzi.lagpuavg.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E5%A4%8F%E8%89%B2/422250975?i=422250979&uo=4","isNew":true,"stats":null,"bg":{"from":"#726531","to":"#4e4520"}},{"title":"ピリオド。","artist":"RADWIMPS","album":"あにゅー","releaseYear":2025,"reason":"埋もれた定番を再び","art":"https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/08/1e/5e081ea4-1f2f-d6f8-7db0-2d94740be7f5/25UM1IM46836.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%94%E3%83%AA%E3%82%AA%E3%83%89/1842798505?i=1842798525&uo=4","isNew":false,"stats":null,"bg":{"from":"#846133","to":"#594121"}}]}
+{
+  "pickedAt": "2027-01-02T04:00:05.169Z",
+  "timeBand": "昼",
+  "songs": [
+    {
+      "title": "来世でも",
+      "artist": "Siip",
+      "album": "Siip",
+      "releaseYear": 2021,
+      "reason": "昼に久しぶりの96回再生曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/32/36/7b3236d7-da63-d032-c893-52784d983d5d/21UM1IM24235.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E6%9D%A5%E4%B8%96%E3%81%A7%E3%82%82/1589746981?i=1589747740&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-22T07:26:00.000Z",
+        "lastPlayedAt": "2026-08-24T23:25:54.000Z",
+        "libraryRank": 11,
+        "playCount": 96
+      },
+      "bg": {
+        "from": "#676944",
+        "to": "#45472d"
+      }
+    },
+    {
+      "title": "紫陽花",
+      "artist": "PEOPLE 1",
+      "album": "紫陽花 - Single",
+      "releaseYear": 2022,
+      "reason": "昨年8月以来の133回再生曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/80/b3/16/80b3164f-a6d5-e42f-2613-d99a121af68c/4547366570489.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%B4%AB%E9%99%BD%E8%8A%B1/1629869306?i=1629869309&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:33:44.000Z",
+        "lastPlayedAt": "2026-08-11T06:09:35.000Z",
+        "libraryRank": 3,
+        "playCount": 133
+      },
+      "bg": {
+        "from": "#334a84",
+        "to": "#213159"
+      }
+    },
+    {
+      "title": "さよならミュージック",
+      "artist": "PEOPLE 1",
+      "album": "大衆音楽 - EP",
+      "releaseYear": 2019,
+      "reason": "一昨年8月以来の掘り起こし",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0e/25/e8/0e25e847-4bdc-40e6-5739-470b903ca45e/859755282595_cover.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%88%E3%81%AA%E3%82%89%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF/1490566175?i=1490566575&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T15:31:44.000Z",
+        "lastPlayedAt": "2025-08-04T07:42:40.000Z",
+        "libraryRank": null,
+        "playCount": 52
+      },
+      "bg": {
+        "from": "#804138",
+        "to": "#562a24"
+      }
+    }
+  ]
+}
