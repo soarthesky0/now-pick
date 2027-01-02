@@ -1,1 +1,61 @@
-{"pickedAt":"2027-01-02T06:01:01.667Z","timeBand":"夕方","songs":[{"title":"ラブソング","artist":"amazarashi","album":"ラブソング","releaseYear":2012,"reason":"amazarashiを再び","art":"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/79/27/cd7927d8-4e69-7b0a-ed5f-7bd6b3c8dc7e/4547403029703.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E3%83%A9%E3%83%96%E3%82%BD%E3%83%B3%E3%82%B0/1535525752?i=1535525753&uo=4","isNew":false,"stats":null,"bg":{"from":"#84335b","to":"#59213d"}},{"title":"金木犀の夜","artist":"きのこ帝国","album":"タイム・ラプス","releaseYear":2018,"reason":"きのこ帝国の新発見","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/33/34/be/3334be0d-e6db-aee1-ba05-7ebf6d79359d/00602567931898.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E9%87%91%E6%9C%A8%E7%8A%80%E3%81%AE%E5%A4%9C/1429355656?i=1429356262&uo=4","isNew":true,"stats":null,"bg":{"from":"#3c597b","to":"#273c53"}},{"title":"正夢","artist":"スピッツ","album":"スーベニア","releaseYear":2005,"reason":"昼に合うスピッツ","art":"https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/99/2c/6d992caf-ec4a-c9b6-dffa-b95ebe52d7d2/00602498921760.rgb.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E6%AD%A3%E5%A4%A2/1440738536?i=1440738747&uo=4","isNew":false,"stats":null,"bg":{"from":"#7e3e3a","to":"#552825"}}]}
+{
+  "pickedAt": "2027-01-02T06:59:49.524Z",
+  "timeBand": "夕方",
+  "songs": [
+    {
+      "title": "閃光少女",
+      "artist": "東京事変",
+      "album": "スポーツ",
+      "releaseYear": 2007,
+      "reason": "夕方の疾走感に合う新曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/92/c6/ab92c6f1-968b-0bd6-7d24-71e1e03528b1/00600406798114.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E9%96%83%E5%85%89%E5%B0%91%E5%A5%B3/1440775478?i=1440775858&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#71633d",
+        "to": "#4c4328"
+      }
+    },
+    {
+      "title": "Voice",
+      "artist": "Pay money To my Pain & TAKA",
+      "album": "gene",
+      "releaseYear": 2013,
+      "reason": "久しぶりの49回再生曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d6/a6/14/d6a6143d-32fc-1a32-3e50-b77567268963/4988021817813.png/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/voice/804427090?i=804427134&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2023-06-15T18:40:24.000Z",
+        "lastPlayedAt": "2026-06-14T13:13:19.000Z",
+        "libraryRank": null,
+        "playCount": 49
+      },
+      "bg": {
+        "from": "#7e4b39",
+        "to": "#553125"
+      }
+    },
+    {
+      "title": "宇宙飛行士への手紙",
+      "artist": "BUMP OF CHICKEN",
+      "album": "COSMONAUT",
+      "releaseYear": 2010,
+      "reason": "夕方に聴きたい一曲",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/47/71/a4477114-1485-4a36-3c7a-be5befa1f21d/TFCC-86347WW.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%AE%87%E5%AE%99%E9%A3%9B%E8%A1%8C%E5%A3%AB%E3%81%B8%E3%81%AE%E6%89%8B%E7%B4%99/1464635447?i=1464635490&uo=4",
+      "isNew": false,
+      "stats": {
+        "addedToLibraryAt": "2026-12-06T13:32:02.000Z",
+        "lastPlayedAt": "2026-12-24T14:24:27.000Z",
+        "libraryRank": null,
+        "playCount": 19
+      },
+      "bg": {
+        "from": "#2b6e4a",
+        "to": "#1c4c32"
+      }
+    }
+  ]
+}
