@@ -1,1 +1,51 @@
-{"pickedAt":"2027-01-02T08:02:50.579Z","timeBand":"夕方","songs":[{"title":"魔法の絨毯","artist":"川崎鷹也","album":"I believe in you","releaseYear":2018,"reason":"久しぶりに聴く夕方の名曲","art":"https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/1d/c2/af1dc23c-09fb-3f77-4288-27d15e60bb00/190296596384.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E9%AD%94%E6%B3%95%E3%81%AE%E7%B5%A8%E6%AF%AF/1573810332?i=1573810335&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2023-06-08T14:14:17.000Z","lastPlayedAt":"2026-03-05T12:17:59.000Z","libraryRank":null,"playCount":45},"bg":{"from":"#6c4c4c","to":"#483232"}},{"title":"Aurora (BUMP OF CHICKEN TOUR 2024 Sphery Rendezvous at The Kanazawa Theatre)","artist":"BUMP OF CHICKEN","album":"BUMP OF CHICKEN TOUR 2024 Sphery Rendezvous at The Kanazawa Theatre","releaseYear":2025,"reason":"ライブ音源で夕方に浸る","art":"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/ac/7d/31ac7d31-1dd1-d55d-d477-0ee63aaf170b/4517331098904.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/aurora-bump-of-chicken-tour-2024-sphery-rendezvous/1857547683?i=1857547691&uo=4","isNew":false,"stats":{"addedToLibraryAt":"2026-12-06T13:29:59.000Z","lastPlayedAt":"2026-12-25T00:48:51.000Z","libraryRank":null,"playCount":23},"bg":{"from":"#76672e","to":"#51461e"}},{"title":"青春狂走曲","artist":"サニーデイ・サービス","album":"東京","releaseYear":1996,"reason":"夕方に合う新しい出会い","art":"https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/6f/59/536f59c2-681a-ecc6-579f-da3f4283428f/15794200.jpg/600x600bb.jpg","url":"https://music.apple.com/jp/album/%E9%9D%92%E6%98%A5%E7%8B%82%E8%B5%B0%E6%9B%B2/6797420142?i=6797420148&uo=4","isNew":true,"stats":null,"bg":{"from":"#764742","to":"#4f2e2b"}}]}
+{
+  "pickedAt": "2027-01-02T09:00:22.030Z",
+  "timeBand": "夕方",
+  "songs": [
+    {
+      "title": "筆舌",
+      "artist": "RADWIMPS",
+      "album": "あにゅー",
+      "releaseYear": 2025,
+      "reason": "夕方のRADWIMPSに",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/08/1e/5e081ea4-1f2f-d6f8-7db0-2d94740be7f5/25UM1IM46836.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E7%AD%86%E8%88%8C/1842798505?i=1842798524&uo=4",
+      "isNew": false,
+      "stats": null,
+      "bg": {
+        "from": "#846133",
+        "to": "#594121"
+      }
+    },
+    {
+      "title": "味見",
+      "artist": "MONO NO AWARE",
+      "album": "ザ・ビュッフェ",
+      "releaseYear": 2024,
+      "reason": "新しい出会いを次点で",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/be/6b/80be6bba-0ae9-d949-f122-6d35f9da97ff/4580789637759.png/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/%E5%91%B3%E8%A6%8B/1744294438?i=1744294446&uo=4",
+      "isNew": true,
+      "stats": null,
+      "bg": {
+        "from": "#786040",
+        "to": "#514029"
+      }
+    },
+    {
+      "title": "Light The Light",
+      "artist": "RADWIMPS",
+      "album": "夏のせい ep",
+      "releaseYear": 2020,
+      "reason": "夕方のRADWIMPSに",
+      "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/04/72/710472bb-e36a-7808-88ab-8acc6a0615b4/20UMGIM67761.rgb.jpg/600x600bb.jpg",
+      "url": "https://music.apple.com/jp/album/light-the-light/1528253996?i=1528254116&uo=4",
+      "isNew": false,
+      "stats": null,
+      "bg": {
+        "from": "#406978",
+        "to": "#2a4651"
+      }
+    }
+  ]
+}
